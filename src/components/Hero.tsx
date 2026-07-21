@@ -19,10 +19,11 @@ const Hero = () => {
             Ajay Sreekumar
           </h1>
           <h2 className="text-2xl md:text-3xl text-foreground/80 font-medium mb-6 animate-slide-from-left" style={{ animationDelay: "0.1s" }}>
-            Data Scientist with Expertise in Machine Learning, NLP, LLMOps, and Predictive Analytics | Master's in Data Science (4.0 GPA), University of Arizona
+            Forward Deployed Engineer
           </h2>
-          
-          {/* Removed the paragraph with duplicate information */}
+          <p className="text-muted-foreground mb-8 max-w-2xl mx-auto animate-fade-in" style={{ animationDelay: "0.2s" }}>
+            Building production-ready AI systems with LLMs, RAG, agentic workflows, and applied software engineering.
+          </p>
           
           <div className="flex flex-wrap justify-center gap-4 mb-10 animate-fade-in" style={{ animationDelay: "0.3s" }}>
             <Button asChild className="animate-bounce hover:animate-none">

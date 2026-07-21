@@ -24,7 +24,7 @@ Key Contributions:
 
 Impact:
 This project demonstrates how tailored LLM architectures and optimized pipelines can be integrated into developer workflows, significantly advancing productivity, accuracy, and real-time usability in mission-critical environments like aerospace and defense.`,
-    imageUrl: "https://www.weetechsolution.com/wp-content/uploads/2023/04/How-to-use-GitHub-Copilot-in-VSCode.jpg",
+    imageUrl: "/lovable-uploads/7f3a93c9-f007-4606-a745-d2c2dbebd44b.png",
     tags: ["Machine Learning", "LLM", "RAG", "NLP"],
     achievements: ["90% increase in code generation accuracy", "80% reduction in inference latency", "30+ hours saved per month"],
     githubUrl: "https://github.com/AjaySreekumar47/OML-Copilot",

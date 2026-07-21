@@ -12,7 +12,7 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-semibold mb-4">Ajay Sreekumar</h3>
             <p className="text-white/80 mb-4">
-              Data Scientist & Machine Learning Engineer focused on building practical solutions using AI and machine learning.
+              Forward Deployed Engineer building production-ready AI systems with LLMs, RAG, agentic workflows, and applied software engineering.
             </p>
             <div className="flex space-x-4">
               <a 
@@ -59,11 +59,8 @@ const Footer = () => {
             <p className="text-white/80 mb-2">
               Email: <a href="mailto:ajaysreekumar.nmims@gmail.com" className="hover:underline">ajaysreekumar.nmims@gmail.com</a>
             </p>
-            <p className="text-white/80 mb-2">
-              Phone: <a href="tel:+17758306747" className="hover:underline">+1-(775)-830-6747</a>
-            </p>
             <p className="text-white/80 mb-4">
-              Location: Arizona, USA
+              Location: Jersey City, New Jersey
             </p>
           </div>
         </div>

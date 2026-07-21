@@ -22,21 +22,21 @@ const About = () => {
           {/* Right column - Content */}
           <div className="flex flex-col justify-center space-y-3">
             <p>
-              I'm a passionate <span className="highlight">Data Scientist</span> and <span className="highlight">Machine Learning Engineer</span> with experience developing practical solutions to complex problems at NASA Jet Propulsion Laboratory, BAE Systems, Los Alamos National Lab, and Accenture.
+              I'm a <span className="highlight">Forward Deployed Engineer</span> at <span className="highlight">Winlen Technologies</span>, contributing to applied AI and software engineering projects{" "}across product workflows including agentic automation, dashboards, integrations, and data-driven internal tools.
             </p>
             
             <p>
-              With a Master's in Data Science from the University of Arizona (GPA: 4.0), I specialize in building 
-              <span className="highlight"> machine learning models</span>,
-              <span className="highlight"> NLP pipelines</span>, and 
-              <span className="highlight"> data-driven systems</span> that deliver actionable insights.
+              My work connects business requirements with production-oriented software components including
+              <span className="highlight"> backend services</span>,
+              <span className="highlight"> workflow logic</span>,
+              <span className="highlight"> APIs</span>, and user-facing dashboards.
             </p>
             
             <p>
-              My experience spans across various domains including 
-              <span className="highlight"> Retrieval Augmented Generation (RAG)</span>, 
-              <span className="highlight"> LLMOps</span>, and 
-              <span className="highlight"> real-time analytics</span> systems.
+              My focus areas include <span className="highlight">production-oriented applied AI</span>,
+              <span className="highlight"> LLM systems</span>,
+              <span className="highlight"> retrieval-augmented generation</span>,
+              <span className="highlight"> agentic workflows</span>, multimodal AI, and practical software engineering. My experience also includes work with the University of Arizona, NASA Jet Propulsion Laboratory, Los Alamos National Laboratory, and Accenture.
             </p>
             
             <div className="flex flex-wrap gap-3 mt-1">
