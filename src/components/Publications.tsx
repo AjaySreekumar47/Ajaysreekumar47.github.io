@@ -10,10 +10,7 @@ interface Publication {
   abstract: string;
   keywords: string[];
   link?: string;
-<<<<<<< HEAD
-=======
   image?: string;
->>>>>>> 1f36983f5ea400c76f58f5216bf433352cb286fb
 }
 
 const publicationsData: Publication[] = [
@@ -34,12 +31,8 @@ const publicationsData: Publication[] = [
       "Machine Learning",
       "Computational Linguistics"
     ],
-<<<<<<< HEAD
-    link: "https://aclanthology.org/2025.aisd-main.6/"
-=======
     link: "https://aclanthology.org/2025.aisd-main.6/",
     image: "/placeholder.svg"
->>>>>>> 1f36983f5ea400c76f58f5216bf433352cb286fb
   }
 ];
 
@@ -48,15 +41,9 @@ const PublicationCard = ({ publication }: { publication: Publication }) => (
     <CardHeader className="pb-2 pt-4 px-4 bg-data-light/50 border-b border-data-blue/10">
       <div className="flex items-center gap-2 mb-1">
         <FileText className="h-4 w-4 text-data-blue" />
-<<<<<<< HEAD
-        <h3 className="text-base font-semibold">{publication.title}</h3>
-      </div>
-      <div className="text-xs text-muted-foreground flex justify-between items-center gap-1 mt-1">
-=======
         <h3 className="text-base font-semibold text-gray-600 dark:text-gray-200">{publication.title}</h3>
       </div>
       <div className="text-xs text-black dark:text-white flex justify-between items-center gap-1 mt-1">
->>>>>>> 1f36983f5ea400c76f58f5216bf433352cb286fb
         <div className="flex items-center gap-1">
           <BookOpen className="h-3 w-3" />
           <span>{publication.venue}, {publication.year}</span>
@@ -77,18 +64,6 @@ const PublicationCard = ({ publication }: { publication: Publication }) => (
     <CardContent className="p-4">
       <div className="flex items-center gap-1 mb-2">
         <Users className="h-3 w-3 text-data-blue flex-shrink-0" />
-<<<<<<< HEAD
-        <p className="text-xs">{publication.authors}</p>
-      </div>
-      
-      <div className="mt-3">
-        <h4 className="text-xs font-semibold mb-1">Abstract:</h4>
-        <p className="text-xs leading-relaxed text-muted-foreground">{publication.abstract}</p>
-      </div>
-      
-      <div className="mt-3">
-        <h4 className="text-xs font-semibold mb-1">Keywords:</h4>
-=======
         <p className="text-xs text-gray-600 dark:text-gray-300">{publication.authors}</p>
       </div>
       
@@ -99,16 +74,11 @@ const PublicationCard = ({ publication }: { publication: Publication }) => (
       
       <div className="mt-3">
         <h4 className="text-xs font-semibold mb-1 text-black dark:text-white">Keywords:</h4>
->>>>>>> 1f36983f5ea400c76f58f5216bf433352cb286fb
         <div className="flex flex-wrap gap-1">
           {publication.keywords.map((keyword, index) => (
             <span 
               key={index} 
-<<<<<<< HEAD
-              className="text-xs px-1.5 py-0.5 bg-white rounded-full border border-data-blue/20 shadow-sm"
-=======
               className="text-xs px-1.5 py-0.5 bg-white dark:bg-gray-800 rounded-full border border-data-blue/20 shadow-sm text-black dark:text-white"
->>>>>>> 1f36983f5ea400c76f58f5216bf433352cb286fb
             >
               {keyword}
             </span>
@@ -120,27 +90,18 @@ const PublicationCard = ({ publication }: { publication: Publication }) => (
 );
 
 const Publications = () => {
-<<<<<<< HEAD
-  return (
-    <section id="publications" className="py-8 bg-white">
-      <div className="section-container py-8">
-        <h2 className="section-title mb-6">Publications</h2>
-=======
   const llmCodeImage = "https://images.unsplash.com/photo-1498050108023-c5249f4df085";
 
   return (
     <section id="publications" className="py-8 bg-white dark:bg-background">
       <div className="section-container py-8">
         <h2 className="section-title mb-6 text-black dark:text-white">Publications</h2>
->>>>>>> 1f36983f5ea400c76f58f5216bf433352cb286fb
         
         <div className="grid gap-6">
           {publicationsData.map((publication, index) => (
             <PublicationCard key={index} publication={publication} />
           ))}
         </div>
-<<<<<<< HEAD
-=======
         
         <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="rounded-lg overflow-hidden shadow-md">
@@ -166,7 +127,6 @@ const Publications = () => {
             </div>
           </div>
         </div>
->>>>>>> 1f36983f5ea400c76f58f5216bf433352cb286fb
       </div>
     </section>
   );
