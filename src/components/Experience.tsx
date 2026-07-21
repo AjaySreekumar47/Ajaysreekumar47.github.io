@@ -5,17 +5,45 @@ interface TimelineItem {
   company: string;
   role: string;
   period: string;
+  location?: string;
   description: string;
   achievements: string[];
-  technologies: string[];
+  technologies?: string[];
   logoUrl?: string;
 }
 
 const experiences: TimelineItem[] = [
   {
-    company: "University of Arizona | NASA Jet Propulsion Laboratory | BAE Systems",
-    role: "Machine Learning Researcher",
-    period: "Jan 2025 - Present",
+    company: "Winlen Technologies",
+    role: "Forward Deployed Engineer",
+    period: "June 2026 - Present",
+    description: "Contributing to applied AI and software engineering projects across product workflows including agentic automation, dashboards, integrations, and data-driven internal tools.",
+    achievements: [
+      "Connecting business requirements with production-oriented backend services, workflow logic, APIs, and user-facing dashboards",
+      "Working across applied AI, agentic workflows, automation, product engineering, data visualization, and software systems development"
+    ],
+    logoUrl: "/lovable-uploads/winlen-logo.png"
+  },
+  {
+    company: "University of Arizona College of Engineering",
+    role: "Scientific Researcher",
+    period: "June 2025 - May 2026",
+    location: "Tucson, AZ",
+    description: "Designed and implemented vision-language pipelines for surgical perception, integrating captioning, detection, and segmentation models for promptable understanding of endoscopic imagery.",
+    achievements: [
+      "Engineered modular multimodal architectures using SAM, BLIP/BLIP-2, CLIPSeg, Grounding DINO, and SEEM-based workflows",
+      "Developed reproducible segmentation evaluation pipelines with batch inference, mask generation, Dice, and IoU metrics",
+      "Built dataset pipelines for EndoVis2017 and EndoVis2018 with stereo-aware loading, frame-label alignment, and scalable iteration across surgical video sequences",
+      "Analyzed failure modes and performance trade-offs across zero-shot and prompt-guided approaches"
+    ],
+    technologies: ["Python", "SAM", "BLIP", "BLIP-2", "CLIPSeg", "Grounding DINO", "SEEM", "Computer Vision", "Vision-Language Models"],
+    logoUrl: "/lovable-uploads/vsi-lab-uofa.png"
+  },
+  {
+    company: "NASA Jet Propulsion Laboratory",
+    role: "Machine Learning Engineer",
+    period: "January 2025 - May 2025",
+    location: "Tucson, AZ",
     description: "Built an AI Copilot using open-source LLMs and LangChain to enhance developer productivity and code quality.",
     achievements: [
       "Built an AI Copilot using open-source LLMs (7B–13B) and LangChain, improving code generation accuracy by 90%",
@@ -53,6 +81,15 @@ const experiences: TimelineItem[] = [
   }
 ];
 
+const getCompanyInitials = (company: string) =>
+  company
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((word) => word.charAt(0).toUpperCase())
+    .join("") || "?";
+
 const TimelineItem = ({ item, isLast }: { item: TimelineItem, isLast: boolean }) => (
   <div className="relative pl-8 pb-8">
     {/* Timeline line */}
@@ -70,20 +107,30 @@ const TimelineItem = ({ item, isLast }: { item: TimelineItem, isLast: boolean })
     <div className="bg-card rounded-lg p-6 border border-border shadow-sm">
       <div className="flex flex-wrap md:flex-nowrap justify-between items-start mb-2">
         <div className="flex items-center gap-3 mb-2 md:mb-0">
-          {item.logoUrl && (
-            <div className="w-8 h-8 md:w-10 md:h-10 flex-shrink-0">
+          <div className="w-8 h-8 md:w-10 md:h-10 flex-shrink-0">
+            {item.logoUrl ? (
               <img 
                 src={item.logoUrl} 
                 alt={`${item.company} logo`}
                 className="w-full h-full object-contain"
               />
-            </div>
-          )}
+            ) : (
+              <div
+                className="w-full h-full rounded-full bg-data-blue/10 text-data-blue flex items-center justify-center text-xs md:text-sm font-semibold"
+                aria-label={`${item.company} initials`}
+              >
+                {getCompanyInitials(item.company)}
+              </div>
+            )}
+          </div>
           <h3 className="text-xl font-bold text-foreground">{item.company}</h3>
         </div>
         <span className="text-sm text-muted-foreground bg-secondary px-2.5 py-1 rounded-full">{item.period}</span>
       </div>
       <h4 className="text-lg font-medium text-data-blue mb-3">{item.role}</h4>
+      {item.location && (
+        <p className="text-sm text-muted-foreground mb-3">{item.location}</p>
+      )}
       
       <p className="text-muted-foreground mb-4">{item.description}</p>
       
@@ -96,14 +143,16 @@ const TimelineItem = ({ item, isLast }: { item: TimelineItem, isLast: boolean })
         </ul>
       </div>
       
-      <div>
-        <h5 className="text-sm font-semibold mb-2">Technologies:</h5>
-        <div className="flex flex-wrap">
-          {item.technologies.map((tech) => (
-            <span key={tech} className="tag">{tech}</span>
-          ))}
+      {item.technologies && item.technologies.length > 0 && (
+        <div>
+          <h5 className="text-sm font-semibold mb-2">Technologies:</h5>
+          <div className="flex flex-wrap">
+            {item.technologies.map((tech) => (
+              <span key={tech} className="tag">{tech}</span>
+            ))}
+          </div>
         </div>
-      </div>
+      )}
     </div>
   </div>
 );
@@ -130,21 +179,20 @@ const Experience = () => {
             <div className="flex flex-wrap justify-between items-start">
               <div>
                 <h4 className="font-semibold">University of Arizona</h4>
-                <p className="text-muted-foreground">Master of Science, Data Science</p>
+                <p className="text-muted-foreground">Master of Science in Data Science</p>
               </div>
               <div className="text-right">
                 <p className="font-medium">GPA: 4.0/4.0</p>
-                <p className="text-muted-foreground">2023 - 2025</p>
+                <p className="text-muted-foreground">August 2023 - May 2025</p>
               </div>
             </div>
             
             <div className="flex flex-wrap justify-between items-start">
               <div>
-                <h4 className="font-semibold">Bachelor of Engineering</h4>
-                <p className="text-muted-foreground">Electronics & Communications Engineering</p>
+                <h4 className="font-semibold">SVKM's Narsee Monjee Institute of Management Studies (NMIMS)</h4>
+                <p className="text-muted-foreground">Bachelor of Technology in Electronics and Communications Engineering</p>
               </div>
               <div className="text-right">
-                <p className="font-medium">GPA: 3.09/4.0</p>
                 <p className="text-muted-foreground">2014 - 2018</p>
               </div>
             </div>
