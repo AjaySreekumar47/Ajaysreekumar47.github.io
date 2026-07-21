@@ -9,8 +9,6 @@ import { ProjectCard } from "./project/ProjectCard";
 const Projects = () => {
   const isMobile = useIsMobile();
   
-<<<<<<< HEAD
-=======
   // Add logos and images to projects
   const enhancedProjects = projects.map(project => {
     if (project.title.includes("AI Copilot") || project.organization?.includes("NASA")) {
@@ -52,7 +50,6 @@ const Projects = () => {
     }
   });
   
->>>>>>> 1f36983f5ea400c76f58f5216bf433352cb286fb
   return (
     <section id="projects" className="py-10 sm:py-16">
       <div className="section-container">
@@ -65,11 +62,7 @@ const Projects = () => {
         </p>
         
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 mt-6 sm:mt-8">
-<<<<<<< HEAD
-          {projects.map((project) => (
-=======
           {enhancedProjects.map((project) => (
->>>>>>> 1f36983f5ea400c76f58f5216bf433352cb286fb
             <ProjectCard key={project.title} project={project} />
           ))}
         </div>
