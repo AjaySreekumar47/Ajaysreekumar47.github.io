@@ -22,23 +22,14 @@ const About = () => {
           {/* Right column - Content */}
           <div className="flex flex-col justify-center space-y-3">
             <p>
-              I'm a <span className="highlight">Forward Deployed Engineer</span> at <span className="highlight">Winlen Technologies</span>, contributing to applied AI and software engineering projects{" "}across product workflows including agentic automation, dashboards, integrations, and data-driven internal tools.
+              At <span className="highlight">Augmented Intelligence</span>, I turned support policies into agent workflows on Apollo-1. I expanded topic coverage from 5 to 12 plus a fallback and built a 73-scenario evaluation that scored routing and answer quality separately. The results helped me trace why a request to change plans could end up in device support.
             </p>
-            
             <p>
-              My work connects business requirements with production-oriented software components including
-              <span className="highlight"> backend services</span>,
-              <span className="highlight"> workflow logic</span>,
-              <span className="highlight"> APIs</span>, and user-facing dashboards.
+              At <span className="highlight">Winlen Technologies</span>, I shipped an LLM assistant inside an insurer’s reporting product so business teams could ask questions about the quote metrics and errors they were already looking at. I also built tenant access controls and co-developed a claims intake prototype that sent uncertain fields to human reviewers.
             </p>
-            
             <p>
-              My focus areas include <span className="highlight">production-oriented applied AI</span>,
-              <span className="highlight"> LLM systems</span>,
-              <span className="highlight"> retrieval-augmented generation</span>,
-              <span className="highlight"> agentic workflows</span>, multimodal AI, and practical software engineering. My experience also includes work with the University of Arizona, NASA Jet Propulsion Laboratory, Los Alamos National Laboratory, and Accenture.
+              My research spans a grammar-checked VS Code copilot with <span className="highlight">NASA JPL</span>, a 12-model benchmark for Fortran-to-C++ translation at <span className="highlight">Los Alamos</span>, and vision-language models for surgical imagery at the University of Arizona.
             </p>
-            
             <div className="flex flex-wrap gap-3 mt-1">
               <Button variant="outline" asChild>
                 <a href="#experience">View Experience</a>

@@ -22,7 +22,7 @@ const Hero = () => {
             Forward Deployed Engineer
           </h2>
           <p className="text-muted-foreground mb-8 max-w-2xl mx-auto animate-fade-in" style={{ animationDelay: "0.2s" }}>
-            Building production-ready AI systems with LLMs, RAG, agentic workflows, and applied software engineering.
+            I build AI assistants for real business workflows and design evaluations that show where they break.
           </p>
           
           <div className="flex flex-wrap justify-center gap-4 mb-10 animate-fade-in" style={{ animationDelay: "0.3s" }}>
