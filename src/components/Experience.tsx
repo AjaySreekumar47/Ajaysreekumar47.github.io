@@ -14,70 +14,70 @@ interface TimelineItem {
 
 const experiences: TimelineItem[] = [
   {
+    company: "Augmented Intelligence (AUI)",
+    role: "Forward Deployed Engineer",
+    period: "November 2026–Present",
+    description: "Business rules, routing, and evaluation for enterprise agent prototypes.",
+    achievements: ["Prototyped a customer support agent migration on Apollo-1, expanding coverage from 5 to 12 explicit topics plus a fallback. Used execution traces to revise routing precedence so requests such as changing a subscription could reach the right workflow even when the user also mentioned a device fault.", "Built a 73-scenario evaluation suite that scored intent routing and answer quality separately, making it possible to distinguish a wrong route from a wrong answer. Tested knowledge grounding, multi-turn context, and adherence to support policies.", "Built a Delta Air Lines disruption recovery proof of concept, encoding seat availability, connection times, and fare rules in executable YAML policies. Used a 14-case local suite to test itinerary recommendations and simulated booking changes, and handed off trace-backed reproductions of confirmation and refund-routing failures."],
+    technologies: ["Apollo-1", "YAML", "Agent Evaluation"],
+    logoUrl: "/lovable-uploads/aui-logo.png"
+  },
+  {
     company: "Winlen Technologies",
     role: "Forward Deployed Engineer",
-    period: "June 2026 - Present",
-    description: "Contributing to applied AI and software engineering projects across product workflows including agentic automation, dashboards, integrations, and data-driven internal tools.",
-    achievements: [
-      "Connecting business requirements with production-oriented backend services, workflow logic, APIs, and user-facing dashboards",
-      "Working across applied AI, agentic workflows, automation, product engineering, data visualization, and software systems development"
-    ],
+    period: "June–November 2026",
+    description: "Customer-facing AI and software delivery for insurance workflows.",
+    achievements: ["Shipped an LLM assistant embedded in PolicyPulse for Donegal Insurance Group. Business users could ask about the quote metrics, errors, and application performance they were viewing, with answers grounded in the report’s structured data.", "Integrated a follow-on Python/FastAPI and LangGraph agent with the existing C#/.NET and Vue application. Used Qdrant to retrieve documentation and schema context and streamed responses through SignalR while preserving the existing chat interface.", "Designed and implemented multi-tenant authentication and authorization for PolicyPulse, integrating Microsoft Entra ID and Amazon Cognito through OIDC and enforcing tenant scope and group-based resource permissions on protected APIs.", "Co-built an insurance claims intake prototype with two other engineers. Implemented Tesseract OCR and document parsing for files stored in Amazon S3, kept page references for extracted evidence, and routed conflicting or low-confidence fields to human review before packet assembly."],
+    technologies: ["Python", "FastAPI", "LangGraph", "Qdrant", "C#/.NET", "Vue", "Azure DevOps"],
     logoUrl: "/lovable-uploads/winlen-logo.png"
   },
   {
-    company: "University of Arizona College of Engineering",
-    role: "Scientific Researcher",
-    period: "June 2025 - May 2026",
+    company: "University of Arizona, College of Engineering",
+    role: "Volunteer Researcher, Surgical Perception",
+    period: "June 2025–May 2026",
     location: "Tucson, AZ",
-    description: "Designed and implemented vision-language pipelines for surgical perception, integrating captioning, detection, and segmentation models for promptable understanding of endoscopic imagery.",
-    achievements: [
-      "Engineered modular multimodal architectures using SAM, BLIP/BLIP-2, CLIPSeg, Grounding DINO, and SEEM-based workflows",
-      "Developed reproducible segmentation evaluation pipelines with batch inference, mask generation, Dice, and IoU metrics",
-      "Built dataset pipelines for EndoVis2017 and EndoVis2018 with stereo-aware loading, frame-label alignment, and scalable iteration across surgical video sequences",
-      "Analyzed failure modes and performance trade-offs across zero-shot and prompt-guided approaches"
-    ],
-    technologies: ["Python", "SAM", "BLIP", "BLIP-2", "CLIPSeg", "Grounding DINO", "SEEM", "Computer Vision", "Vision-Language Models"],
+    description: "Computer vision research focused on endoscopic imagery.",
+    achievements: ["Adapted SEEM/X-Decoder for promptable segmentation of surgical instruments and tissue in endoscopic imagery. Built modular PyTorch pipelines combining models such as Grounding DINO, SAM, and BLIP-2.", "Built stereo-aware EndoVis 2017 and 2018 data loaders and a reproducible evaluation workflow that exported mask overlays and reported Dice and IoU by class, sequence, and camera view. Ran end-to-end evaluations on EndoVis 2017 and smoke tests on EndoVis 2018."],
+    technologies: ["PyTorch", "SAM", "Grounding DINO", "SEEM", "Dice / IoU"],
     logoUrl: "/lovable-uploads/vsi-lab-uofa.png"
   },
   {
     company: "NASA Jet Propulsion Laboratory",
-    role: "Machine Learning Engineer",
-    period: "January 2025 - May 2025",
-    location: "Tucson, AZ",
-    description: "Built an AI Copilot using open-source LLMs and LangChain to enhance developer productivity and code quality.",
-    achievements: [
-      "Built an AI Copilot using open-source LLMs (7B–13B) and LangChain, improving code generation accuracy by 90%",
-      "Reduced inference latency by 80% via optimized data pipelines and RAG integration",
-      "Developed a VS Code plugin that boosted developer productivity by 30+ hours/month"
-    ],
-    technologies: ["LangChain", "Python", "Sentence Transformers", "Tiktoken", "Pydantic", "Lark", "FastAPI", "Docker", "Git", "VS Code API"],
+    role: "Machine Learning Engineer · OML Copilot Research Collaboration",
+    period: "January–May 2025",
+    location: "Remote",
+    description: "Developer tooling for a specialized systems modeling language.",
+    achievements: ["Built a VS Code copilot for Ontological Modeling Language with NASA JPL collaborators. Grounded suggestions in retrieved examples and workspace dependencies, and used a Lark grammar and schema validation to check generated code and feed errors back into the model.", "Optimized the inference pipeline, reducing latency by approximately 80% in project testing. Presented the prototype and findings to JPL, University of Arizona, and BAE Systems stakeholders and at the onto:Nexus workshop."],
+    technologies: ["Python", "LangChain", "RAG", "Lark", "VS Code"],
     logoUrl: "/lovable-uploads/7f3a93c9-f007-4606-a745-d2c2dbebd44b.png"
   },
   {
     company: "Los Alamos National Laboratory",
-    role: "Data Science Intern – LLMOps",
-    period: "May 2024 - Aug 2024",
-    description: "Advanced LLM operations and scientific modeling through evaluation frameworks and multi-modal techniques.",
-    achievements: [
-      "Engineered ML evaluation framework for 12 LLMs using CodeBLEU and stratified sampling",
-      "Improved translation accuracy of Fortran-to-C++ by 42% using reinforcement learning",
-      "Built ViT-based models for scientific forecasting; enhanced forecasting accuracy by 20%"
-    ],
-    technologies: ["PyTorch", "TensorFlow", "Vision Transformers", "CodeBLEU", "NumPy", "pandas", "SQL", "t-SNE", "UMAP", "Git"],
+    role: "Data Science Research Intern",
+    period: "May–August 2024",
+    location: "Los Alamos, NM",
+    description: "Applied ML research for legacy software and scientific simulation.",
+    achievements: ["Benchmarked 12 open-source LLMs on legacy Fortran-to-C++ translation using compilation outcomes, error analysis, and CodeBLEU. Tested compiler-feedback loops for iterative correction and co-authored the resulting NAACL 2025 workshop paper.", "Fine-tuned Vision Transformers to forecast future timesteps from multivariate simulation imagery as part of a scientific foundation model research initiative."],
+    technologies: ["LLM Evaluation", "CodeBLEU", "Vision Transformers"],
     logoUrl: "/lovable-uploads/3926183e-0908-4c50-9e55-408031bdb5e6.png"
   },
   {
-    company: "Accenture Technology",
+    company: "Accenture",
     role: "Application Development Analyst",
-    period: "Jun 2018 - Jun 2021",
-    description: "Led data engineering and analytics solutions for Mondelez International to improve business operations.",
-    achievements: [
-      "Created predictive models on CRM & transaction data; improved efficiency by 60%",
-      "Built real-time streaming pipelines with Spark + Kafka + Azure Event Hubs",
-      "Developed business dashboards with Tableau and AWS QuickSight, reducing reporting time by 90%"
-    ],
-    technologies: ["Python", "PySpark", "Spark SQL", "Spark Streaming", "Kafka", "Azure Event Hubs", "SQL", "NLTK", "Tableau", "AWS QuickSight", "BigQuery", "Git"],
+    period: "2018–2021 · Promoted from Application Development Associate in 2020",
+    description: "Application engineering and production support for Mondelēz International.",
+    achievements: ["Became the primary engineering contact for 12 Mondelēz International applications after five months, handling change requests, leading critical incident calls, and supporting financial reconciliation workflows used by 50+ daily users.", "Diagnosed application and data-flow issues across C#/.NET and SQL Server, monitored ETL jobs and stored procedures, and translated customer requests into changes to application workflows, interfaces, and database structures."],
+    technologies: ["C#/.NET", "SQL Server", "ETL"],
     logoUrl: "/lovable-uploads/55dd4af5-ea17-4614-a004-c52eaddc277a.png"
+  },
+  {
+    company: "Ion Exchange",
+    role: "Project Intern",
+    period: "Summer 2017",
+    location: "Mumbai, India",
+    description: "",
+    achievements: ["Supported PLC systems engineering at a water filtration plant."],
+    technologies: ["PLC"]
   }
 ];
 
@@ -132,7 +132,7 @@ const TimelineItem = ({ item, isLast }: { item: TimelineItem, isLast: boolean })
         <p className="text-sm text-muted-foreground mb-3">{item.location}</p>
       )}
       
-      <p className="text-muted-foreground mb-4">{item.description}</p>
+      {item.description && <p className="text-muted-foreground mb-4">{item.description}</p>}
       
       <div className="mb-4">
         <h5 className="text-sm font-semibold mb-2">Key Accomplishments:</h5>
