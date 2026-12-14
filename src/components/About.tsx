@@ -22,13 +22,10 @@ const About = () => {
           {/* Right column - Content */}
           <div className="flex flex-col justify-center space-y-3">
             <p>
-              At <span className="highlight">Augmented Intelligence</span>, I turned support policies into agent workflows on Apollo-1. I expanded topic coverage from 5 to 12 plus a fallback and built a 73-scenario evaluation that scored routing and answer quality separately. The results helped me trace why a request to change plans could end up in device support.
+              I’m a <span className="highlight">forward deployed engineer</span> with a master’s in data science and a background in enterprise software and applied ML research. I’m good at taking a workflow people know by heart but haven’t fully written down, figuring out the rules and exceptions with them, and turning it into software they can use.
             </p>
             <p>
-              At <span className="highlight">Winlen Technologies</span>, I shipped an LLM assistant inside an insurer’s reporting product so business teams could ask questions about the quote metrics and errors they were already looking at. I also built tenant access controls and co-developed a claims intake prototype that sent uncertain fields to human reviewers.
-            </p>
-            <p>
-              My research spans a grammar-checked VS Code copilot with <span className="highlight">NASA JPL</span>, a 12-model benchmark for Fortran-to-C++ translation at <span className="highlight">Los Alamos</span>, and vision-language models for surgical imagery at the University of Arizona.
+              I build across the stack, from retrieval and multimodal models to the APIs, access controls, and interfaces that put them in users’ hands. I’ve shipped AI into an enterprise product, built evaluations that help engineers diagnose agent failures, and co-authored published research on LLM code translation. I can take a project from an open-ended customer conversation through implementation, testing, and rollout.
             </p>
             <div className="flex flex-wrap gap-3 mt-1">
               <Button variant="outline" asChild>
