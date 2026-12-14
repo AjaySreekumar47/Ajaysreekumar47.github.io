@@ -3,6 +3,19 @@ import { Project } from "./ProjectCard";
 
 export const projects: Project[] = [
   {
+    title: "Library Contents Claim Agent",
+    description: "Built a voice-and-camera prototype that turns shelf footage into a reviewable, evidence-linked inventory for a library contents claim.",
+    tags: ["Multimodal AI", "Inventory", "Evidence Capture"],
+    achievements: [
+      "Captures shelf images and accepts spoken corrections",
+      "Links inventory entries to supporting evidence",
+      "Exports a structured claim packet for review",
+    ],
+    githubUrl: "https://github.com/AjaySreekumar47/library-claim",
+    technologies: ["Gemini Live", "Python", "FastAPI", "SQLite"],
+    featured: true,
+  },
+  {
     title: "🚀 AI-Driven Co-Pilot for OML: Revolutionizing Systems Engineering at NASA JPL",
     description: "Developed an AI-driven coding Copilot using open-source LLMs and the LangChain framework, improving code generation accuracy by 90% and reducing inference latency by 80%.",
     shortDescription: "Developed an AI-driven coding Copilot using open-source LLMs and the LangChain framework, improving code generation accuracy by 90% and reducing inference latency by 80%. Leveraged advanced NLP techniques, retrieval-augmented generation (RAG), and custom VS Code tooling to enhance developer productivity and model performance.",
