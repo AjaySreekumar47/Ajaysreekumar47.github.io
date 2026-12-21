@@ -10,7 +10,7 @@ const featuredCredentials = [
   {
     title: "Claude Platform 101",
     issuer: "Anthropic Claude Academy",
-    detail: "Course completion badge",
+    detail: "Course completion badge · December 14, 2026",
   },
   {
     title: "AI Agents Fundamentals",
@@ -23,33 +23,47 @@ const featuredCredentials = [
     detail: "AI engineering and MLOps",
   },
   {
-    title: "TensorFlow Developer Certificate for 2022",
-    issuer: "Zero To Mastery",
-    detail: "TensorFlow training",
+    title: "TensorFlow Developer Certificate in 2022: Zero to Mastery",
+    issuer: "Udemy",
+    detail: "Course completion certificate · August 2022",
   },
   {
-    title: "AI Fluency for Builders",
+    title: "AI Fluency for builders",
     issuer: "Anthropic Claude Academy",
-    detail: "Course completion badge",
+    detail: "Course completion badge · December 14, 2026",
   },
 ];
 
-const additionalCredentials = [
-  "Data Science: Transformers for Natural Language Processing",
-  "Machine Learning with Python",
-  "Complete Machine Learning and Data Science Bootcamp 2022",
-  "IBM Data Science Specialization",
-  "Data Engineering Masterclass – Data Vidhya",
-  "Taming Big Data with Apache Spark & Python",
-  "Apache Spark with Scala – Hands On With Big Data",
-  "Streaming Big Data with Spark Streaming & Scala",
-  "Statistics For Data Science",
-  "Google Data Analytics Specialization",
-  "BCG – Data Science Job Simulation",
-  "British Airways – Data Science Job Simulation",
-  "PwC Switzerland – Power BI Job Simulation",
-  "Enhancing Skill Set with Perl",
-  "Verified International Academic Qualifications – World Education Services",
+type AdditionalCredential = {
+  title: string;
+  detail?: string;
+  url?: string;
+};
+
+const additionalCredentials: AdditionalCredential[] = [
+  { title: "Data Science: Transformers for Natural Language Processing" },
+  {
+    title: "Machine Learning with Python",
+    detail: "IBM and Coursera · January 19, 2022",
+    url: "https://www.coursera.org/account/accomplishments/verify/3ZBR5FMVXXA5",
+  },
+  {
+    title: "Complete Machine Learning & Data Science Bootcamp 2022",
+    detail: "Udemy · March 2022",
+    url: "https://www.udemy.com/certificate/UC-fad2b411-faf5-4f31-a980-bf207f458478/",
+  },
+  { title: "IBM Data Science Specialization", detail: "IBM and Coursera · January 2022" },
+  { title: "Data Engineering Masterclass – Data Vidhya" },
+  { title: "Taming Big Data with Apache Spark and Python - Hands On!", detail: "Udemy · October 2022" },
+  { title: "Apache Spark with Scala - Hands On with Big Data!", detail: "Udemy · September 2022" },
+  { title: "Streaming Big Data with Spark Streaming and Scala", detail: "Udemy · November 2022" },
+  { title: "Statistics For Data Science", detail: "Internshala · September 2022" },
+  { title: "Google Data Analytics Specialization", detail: "Google and Coursera · April 2022" },
+  { title: "BCG – Data Science Job Simulation" },
+  { title: "British Airways – Data Science Job Simulation" },
+  { title: "PwC Switzerland – Power BI Job Simulation" },
+  { title: "Enhance Your Skill Set with Perl" },
+  { title: "Verified International Academic Qualifications", detail: "World Education Services" },
 ];
 
 const credentialCount = featuredCredentials.length + additionalCredentials.length;
@@ -81,9 +95,19 @@ const Certifications = () => (
           <ChevronDown aria-hidden="true" className="size-4 transition-transform group-open:rotate-180" />
         </summary>
         <ul className="mt-6 grid gap-x-6 sm:grid-cols-2">
-          {additionalCredentials.map((title) => (
+          {additionalCredentials.map(({ title, detail, url }) => (
             <li key={title} className="border-b border-border py-3 text-sm">
-              {title}
+              <p>{title}</p>
+              {detail && <p className="text-muted-foreground">{detail}</p>}
+              {url && (
+                <a
+                  aria-label={`Verify ${title}`}
+                  className="text-data-blue underline underline-offset-4"
+                  href={url}
+                >
+                  Verify credential
+                </a>
+              )}
             </li>
           ))}
         </ul>
