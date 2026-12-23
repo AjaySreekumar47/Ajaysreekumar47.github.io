@@ -107,7 +107,6 @@ Demonstrates systems-level understanding of transformer inference, numerical val
     ],
     githubUrl: "https://github.com/AjaySreekumar47/CPU-LLM-Inference-Engine",
     technologies: ["C++17", "CMake", "GPT-2", "Safetensors", "KV Cache", "PyTorch", "Hugging Face"],
-    featured: true,
     organization: "Independent Engineering Project",
   },
   {
@@ -138,7 +137,6 @@ Provides the kind of guarded execution boundary needed when AI agents generate c
     ],
     githubUrl: "https://github.com/AjaySreekumar47/Sandboxed-Code-Runner",
     technologies: ["Python 3.12", "Docker", "Linux", "cgroup v2", "seccomp", "QEMU", "WSL 2"],
-    featured: true,
     organization: "Independent Engineering Project",
   },
   {
@@ -169,7 +167,6 @@ Shows end-to-end applied AI/data-product engineering across document ingestion, 
     ],
     githubUrl: "https://github.com/AjaySreekumar47/scientific-doc-ai-kg",
     technologies: ["Python", "FastAPI", "PyMuPDF", "RDFLib", "GraphDB", "SPARQL", "Docker", "GitHub Actions"],
-    featured: true,
     organization: "Independent Engineering Project",
   },
 ];
