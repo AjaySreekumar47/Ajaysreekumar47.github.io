@@ -1,4 +1,3 @@
-
 import { Project } from "./ProjectCard";
 
 export const projects: Project[] = [
@@ -44,8 +43,8 @@ This project demonstrates how tailored LLM architectures and optimized pipelines
     demoUrl: "https://colab.research.google.com/drive/1yEh3t6-C3XvQSfJzBXCoco59BYSHuAZo",
     technologies: ["LangChain", "PyTorch", "Sentence Transformers", "VS Code Extension API", "Pydantic", "Lark"],
     featured: true,
-    organization: "University of Arizona | NASA JPL | BAE Systems",
-    period: "Jan 2025 – Present",
+    organization: "NASA Jet Propulsion Laboratory",
+    period: "Jan 2025 – May 2025",
   },
   {
     title: "🔬 From LLMs to Vision Transformers: Enhancing Code Generation and Multi-Modal Time Series Predictions with Advanced Models",
@@ -81,27 +80,96 @@ This internship showcased how domain-aligned LLMs, reinforcement learning, and v
     period: "May 2024 – Aug 2024",
   },
   {
-    title: "Walmart Demand Prediction",
-    description: "Developed a time series forecasting model to predict product demand for Walmart stores, enabling better inventory management and reduced stockouts.",
-    tags: ["Time Series", "Forecasting", "Machine Learning"],
-    achievements: ["89% prediction accuracy", "Reduced inventory costs by 12%", "Optimized supply chain operations"],
-    githubUrl: "https://github.com/username/walmart-demand-prediction",
-    technologies: ["ARIMA", "Prophet", "Gradient Boosting", "Python", "Pandas"],
+    title: "CPU LLM Inference Engine",
+    description: "Built a standalone C++17 GPT-2 Small inference runtime from checkpoint loading through autoregressive decoding, with numerical parity checks and KV-cached generation.",
+    shortDescription: "A from-scratch C++17 inference runtime for GPT-2 Small with native byte-level BPE, Safetensors loading, transformer forward pass, greedy decoding, KV caching, and reproducible performance benchmarks.",
+    fullDescription: `Built and published a standalone CPU inference runtime for GPT-2 Small (124M parameters) that runs without Python or PyTorch after build and local asset setup.
+
+Key Contributions:
+
+• Implemented a validated FP32 Safetensors loader, native GPT-2 byte-level BPE tokenizer, embeddings, packed QKV projections, causal attention, residual connections, GELU feed-forward layers, normalization, and vocabulary projection.
+
+• Added deterministic greedy autoregressive generation with request-local per-layer KV caching, prompt prefill, and incremental single-token decode.
+
+• Verified tokenizer IDs against Hugging Face Transformers and compared all 50,257 logits with PyTorch FP32 across six cases; maximum absolute error was 0.000267029 with matching top-five token IDs.
+
+• Benchmarked cached and uncached generation across 16, 64, and 256-token prompts. At 256 input tokens, cached generation reduced median latency from 34.476s to 2.675s, a 12.9× improvement.
+
+• Optimized dense projection work while preserving FP32 accumulation order, reducing median latency by 37.9–41.4% uncached and 16.3–34.2% cached versus pre-optimization baselines.
+
+Impact:
+Demonstrates systems-level understanding of transformer inference, numerical validation, performance engineering, memory behavior, and reproducible benchmarking rather than treating LLMs as black-box APIs.`,
+    tags: ["LLM Systems", "Inference", "Performance Engineering", "C++"],
+    achievements: [
+      "PyTorch parity across all 50,257 logits with 0.000267 max absolute error",
+      "12.9× cached-vs-uncached generation speedup at 256 input tokens",
+      "Up to 41.4% median latency reduction from CPU projection optimization",
+    ],
+    githubUrl: "https://github.com/AjaySreekumar47/CPU-LLM-Inference-Engine",
+    technologies: ["C++17", "CMake", "GPT-2", "Safetensors", "KV Cache", "PyTorch", "Hugging Face"],
+    featured: true,
+    organization: "Independent Engineering Project",
   },
   {
-    title: "NYC Taxi Anomaly Detection",
-    description: "Built an anomaly detection system for NYC taxi trip data to identify fraudulent activities and unusual patterns in real-time.",
-    tags: ["Anomaly Detection", "Deep Learning", "AWS"],
-    achievements: ["93% precision in anomaly detection", "AWS Lambda deployment", "Real-time monitoring capability"],
-    githubUrl: "https://github.com/username/nyc-taxi-anomaly-detection",
-    technologies: ["LSTM", "Isolation Forest", "AWS Lambda", "Docker", "TensorFlow"],
+    title: "Sandboxed Code Runner",
+    description: "Built a Linux/Docker execution sandbox for agent-generated Python with filesystem and network isolation, cgroup v2 limits, bounded output, recovery, and reproducible benchmarking.",
+    shortDescription: "A production-minded execution layer for running agent-generated Python under explicit filesystem, network, CPU, memory, process, timeout, output, cleanup, and recovery policies.",
+    fullDescription: `Built and published a Linux Docker runner for executing agent-generated Python under a fixed, testable security and resource policy.
+
+Key Contributions:
+
+• Pinned Python 3.12-slim by image digest and enforced a read-only root filesystem, private input copies, bounded tmpfs scratch, no external networking, non-root execution, dropped capabilities, no-new-privileges, and Docker's default seccomp filter.
+
+• Applied cgroup v2 limits of 0.5 CPU, 128 MiB memory, no container swap, and a 64-task ceiling.
+
+• Implemented monotonic execution deadlines, bounded stdout/stderr capture, cleanup grace periods, durable job records, exact container ownership labels, advisory locking, and interrupted-job recovery.
+
+• Verified the system on a fresh Ubuntu Server 24.04.4 QEMU/WHPX VM with Docker Engine 29.10.2 and cgroup v2. Passed 31 local tests, repeated preflights, live isolation checks, resource-limit checks, interruption tests, and recovery validation.
+
+• Benchmarked the normal CLI on both QEMU/WHPX and WSL 2 with warmups and 30 timed serial runs per workload/backend, recording startup, execution, cleanup, and end-to-end latency.
+
+Impact:
+Provides the kind of guarded execution boundary needed when AI agents generate code that must run predictably, observably, and with constrained access to host resources.`,
+    tags: ["Agent Infrastructure", "Sandboxing", "Linux", "Reliability"],
+    achievements: [
+      "Validated filesystem, network, PID, seccomp, CPU, memory, and task isolation",
+      "31 local tests plus repeated live preflight and recovery checks",
+      "Cross-environment latency benchmarks on QEMU/WHPX and WSL 2",
+    ],
+    githubUrl: "https://github.com/AjaySreekumar47/Sandboxed-Code-Runner",
+    technologies: ["Python 3.12", "Docker", "Linux", "cgroup v2", "seccomp", "QEMU", "WSL 2"],
+    featured: true,
+    organization: "Independent Engineering Project",
   },
   {
-    title: "Japanese Credit Risk Analysis",
-    description: "Designed and implemented a credit risk assessment model for a Japanese financial institution to improve loan approval decisions.",
-    tags: ["Risk Analysis", "Classification", "Financial ML"],
-    achievements: ["85%+ accuracy in risk prediction", "Real-time prediction system", "Reduced default rates by 17%"],
-    githubUrl: "https://github.com/username/japanese-credit-risk",
-    technologies: ["SVM", "Random Forest", "Feature Engineering", "scikit-learn", "XGBoost"],
+    title: "Scientific Document AI + Knowledge Graph",
+    description: "Built an end-to-end scientific document intelligence pipeline that converts PDFs into provenance-linked structured data and RDF knowledge graphs exposed through FastAPI and SPARQL.",
+    shortDescription: "Layout-aware PDF extraction, schema-validated structured data, figure/table asset preservation, RDF graph construction, GraphDB ingestion, SPARQL querying, and API-based serving in one reproducible pipeline.",
+    fullDescription: `Built an end-to-end scientific document intelligence system that turns unstructured research PDFs into structured, queryable knowledge graphs while preserving page-level provenance.
+
+Key Contributions:
+
+• Implemented layout-aware extraction for text blocks, headings, captions, figures, and tables using PyMuPDF geometric parsing, OCR fallback, and table extraction.
+
+• Normalized extracted content into schema-validated JSON with page indexes, normalized bounding boxes, extraction metadata, and deterministic identifiers.
+
+• Converted structured documents into RDF with RDFLib and ingested each document as a named graph in GraphDB for entity-centric SPARQL querying.
+
+• Preserved cropped figure and table assets and linked graph entities back to exact document regions, enabling graph-to-source traceability and explainable retrieval.
+
+• Exposed extraction, RDF generation, ingestion, SPARQL, figure, and table endpoints through FastAPI; containerized GraphDB with Docker Compose and added CI validation with GitHub Actions and Ruff.
+
+Impact:
+Shows end-to-end applied AI/data-product engineering across document ingestion, structured extraction, provenance, APIs, graph infrastructure, containerization, and deployment-oriented project design.`,
+    tags: ["Document AI", "Knowledge Graphs", "RAG Infrastructure", "APIs"],
+    achievements: [
+      "End-to-end PDF → structured JSON → RDF → GraphDB pipeline",
+      "Region-level provenance linking graph entities back to source pages and assets",
+      "FastAPI serving, Dockerized GraphDB, and CI-validated project structure",
+    ],
+    githubUrl: "https://github.com/AjaySreekumar47/scientific-doc-ai-kg",
+    technologies: ["Python", "FastAPI", "PyMuPDF", "RDFLib", "GraphDB", "SPARQL", "Docker", "GitHub Actions"],
+    featured: true,
+    organization: "Independent Engineering Project",
   },
 ];
