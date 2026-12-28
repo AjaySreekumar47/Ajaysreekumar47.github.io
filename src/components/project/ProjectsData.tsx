@@ -140,6 +140,20 @@ Provides the kind of guarded execution boundary needed when AI agents generate c
     organization: "Independent Engineering Project",
   },
   {
+    title: "Framework-Free Coding Agent",
+    description: "Built a Python coding agent that reproduces pricing bugs in disposable fixtures, applies scoped patches, and verifies each fix against the final source.",
+    tags: ["Coding Agents", "Tool Calling", "Verification"],
+    achievements: [
+      "Verified two live Ollama repairs and passed 24 deterministic tests from a clean checkout",
+      "Used direct model HTTP with scoped file tools and allowlisted test commands",
+      "Recorded tool calls, the code diff, and test results tied to the final source snapshot",
+    ],
+    githubUrl: "https://github.com/AjaySreekumar47/framework-free-coding-agent",
+    technologies: ["Python 3.12", "Ollama", "Qwen3", "Responses API", "unittest"],
+    organization: "Independent Engineering Project",
+    period: "December 2026",
+  },
+  {
     title: "Scientific Document AI + Knowledge Graph",
     description: "Built an end-to-end scientific document intelligence pipeline that converts PDFs into provenance-linked structured data and RDF knowledge graphs exposed through FastAPI and SPARQL.",
     shortDescription: "Layout-aware PDF extraction, schema-validated structured data, figure/table asset preservation, RDF graph construction, GraphDB ingestion, SPARQL querying, and API-based serving in one reproducible pipeline.",
