@@ -140,6 +140,20 @@ Provides the kind of guarded execution boundary needed when AI agents generate c
     organization: "Independent Engineering Project",
   },
   {
+    title: "Agent Evaluation and Replay Harness",
+    description: "Built a Python harness that independently grades coding agents, replays recorded model responses while rerunning local tools, and compares prompt changes across matched tasks.",
+    tags: ["Agent Evaluation", "Deterministic Replay", "Regression Testing"],
+    achievements: [
+      "Verified 25 benchmark tasks against 100 reference grades and passed 84 offline tests",
+      "Matched all 19 stable replay events and reproduced a shipping regression",
+      "Ran six live Ollama attempts across three paired tasks. Both prompts passed all three tasks",
+    ],
+    githubUrl: "https://github.com/AjaySreekumar47/Agent-Evaluation-and-Replay-Harness",
+    technologies: ["Python 3.12", "JSONL", "Ollama", "Qwen3"],
+    organization: "Independent Engineering Project",
+    period: "December 2026",
+  },
+  {
     title: "Framework-Free Coding Agent",
     description: "Built a Python coding agent that reproduces pricing bugs in disposable fixtures, applies scoped patches, and verifies each fix against the final source.",
     tags: ["Coding Agents", "Tool Calling", "Verification"],
