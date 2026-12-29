@@ -9,7 +9,8 @@ import { ProjectCard } from "./project/ProjectCard";
 const Projects = () => {
   const isMobile = useIsMobile();
 
-  const enhancedProjects = projects.map(project => {
+  // Keep the homepage to three showcase cards and three compact cards.
+  const enhancedProjects = projects.slice(0, 6).map(project => {
     if (project.organization?.includes("NASA")) {
       return {
         ...project,
